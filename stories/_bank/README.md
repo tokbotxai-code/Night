@@ -1,0 +1,54 @@
+# Bank kadrow Night (stories/_bank)
+
+Kadry 01-31: od wlasciciela. Kadry 32-79: wygenerowane lokalnie (LCM Dreamshaper v7, licencja MIT), 1080x1920, oznaczenie AI w postach. W story.json: {"image_file": "NN.jpg", "motion": "..."}.
+
+| Nr | Scena |
+|---|---|
+| 32 | corridor-a |
+| 33 | corridor-b |
+| 34 | kitchen-a |
+| 35 | kitchen-b |
+| 36 | stairs-a |
+| 37 | stairs-b |
+| 38 | elevator-a |
+| 39 | elevator-b |
+| 40 | bedroom-a |
+| 41 | bedroom-b |
+| 42 | street-a |
+| 43 | street-b |
+| 44 | car-a |
+| 45 | car-b |
+| 46 | bathroom-a |
+| 47 | bathroom-b |
+| 48 | hotel-a |
+| 49 | hotel-b |
+| 50 | basement-a |
+| 51 | basement-b |
+| 52 | livingroom-a |
+| 53 | livingroom-b |
+| 54 | laundromat-a |
+| 55 | laundromat-b |
+| 56 | library-a |
+| 57 | library-b |
+| 58 | lobby-a |
+| 59 | lobby-b |
+| 60 | phone-a |
+| 61 | phone-b |
+| 62 | frontdoor-a |
+| 63 | frontdoor-b |
+| 64 | playground-a |
+| 65 | playground-b |
+| 66 | attic-a |
+| 67 | attic-b |
+| 68 | dining-a |
+| 69 | dining-b |
+| 70 | garage-a |
+| 71 | garage-b |
+| 72 | hospital-a |
+| 73 | hospital-b |
+| 74 | busstop-a |
+| 75 | busstop-b |
+| 76 | forest-a |
+| 77 | forest-b |
+| 78 | handle-a |
+| 79 | handle-b |
