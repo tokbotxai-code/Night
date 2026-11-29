@@ -180,3 +180,17 @@ Seria „The Quiet Floor”: Post 1 = 015 (urwana sprawa: ktoś odebrał telefon
 | 074-landline | 04, 05, 06, 08, 16 |
 | 075-delivery-inside | 04, 05, 06, 08 |
 | 076-smart-meter | 01, 02, 05, 10, 16 |
+
+
+## Bank serii – 10 własnych światów (29.11; 4–6 odcinków każda, nic cudzego)
+Każda seria: jeden narrator, jedno miejsce, motyw przewodni, odcinek urywa sprawę. Hooki robić z konkretną godziną, **nie 3:07 i nie „wszystkie telefony”**. Przed startem porównać z listą cudzych hooków (sekcja „Kontrola własnej serii”).
+1. **The Tenth Stair** – blok z klatką, w której co noc jest o jeden stopień więcej; narrator liczy. Odc. 1: „At 1:12 in the morning the stairs to my flat had thirteen steps. Yesterday there were twelve.”
+2. **Lost Property, Platform 4** – nocna zmiana w biurze rzeczy znalezionych; ktoś odbiera rzeczy, które jeszcze nie zostały zgubione.
+3. **The Quiet Lift Shift** – windziarz w pustym biurowcu; piętro „0,5” widoczne tylko po północy.
+4. **Meter Reader** – odczyty liczników w domach, gdzie licznik pokazuje datę z przyszłości.
+5. **Cold Aisle** – technik serwerowni; urządzenie loguje wejścia osoby, której nie ma w grafiku.
+6. **Fourth Floor Dentist** – recepcjonistka w gabinecie; pacjent na 2:20 umawia się co noc, imię zawsze to samo, karta pusta.
+7. **Radio Silence, 88.4** – nocny prowadzący lokalnego radia; słuchacz dzwoni i opisuje studio, w którym siedzi narrator.
+8. **Allotment 17** – ogródki działkowe; każdy rząd rośnie o tydzień do przodu względem kalendarza.
+9. **Night Ferry Crew** – pokładowy na promie, który zawija do portu, którego nie ma na mapie; pasażerów liczy się za każdym razem inaczej.
+10. **The Guest Room Log** – dziennik gości w domu, w którym nocuje się za darmo; wpisy kończą się podpisem następnego gościa, którym jest narrator.
