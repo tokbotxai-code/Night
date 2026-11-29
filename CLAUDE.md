@@ -264,3 +264,9 @@ Znaczniki czasu: `at` to sekundy od początku sceny albo `"end"` (koniec lektora
 
 ## Jedna komenda: render + kontrole (od 29.11)
 - `python3 tools/render_check.py <id>` (jako zadanie w tle z `run_in_background`) robi po kolei: `check_story.py` → `make_video.py` → długość 61–90 s → arkusz klatek `output/<id>/sheet.jpg` → wykrywanie prawie czarnych kadrów (więcej niż 2 z 15 = błąd). Kody: 1 historia, 2 render, 3 długość, 4 ciemne kadry. `--skip-render` sprawdza gotowy film, `--upload` dodatkowo wrzuca na branch `media`. Po sukcesie i tak obejrzyj `sheet.jpg`.
+
+
+## Praca nonstop (decyzja właściciela 29.11, obowiązuje stale)
+- Gdy jest lista zadań (np. top 50 pomysłów), po skończeniu jednej pozycji **od razu zaczynasz następną**, bez zatrzymywania się na raport i bez czekania na odpowiedź. Raport dajesz dopiero po całej liście albo gdy coś blokuje tylko właściciela (konto, klucz, płatność, kliknięcie w panelu).
+- Odpowiedź kończąca turę = praca stoi, więc nie kończ jej, dopóki zostają pozycje do zrobienia. Przy limicie 5 h ustaw `send_later` na odnowienie i wznów od miejsca, w którym stanąłeś.
+- Każda pozycja nadal wchodzi dopiero po sprawdzeniu w przeglądarce i na żywo; tempo nie obniża jakości.
