@@ -229,3 +229,4 @@ Każda seria: jeden narrator, jedno miejsce, motyw przewodni, odcinek urywa spra
 | 146 | 146-snow-footprints | event (home); kadry z banku; Kokoro am_michael; długi | 78.2 s | 11.12.2026 03:00 UK (22:00 ET dzień wcześniej) | wyrenderowany, media wgrane, ocena 8 (do zaplanowania) |
 | 147 | 147-milk-extra-bottle | object (home); kadry z banku; Kokoro bm_george; długi | 85.6 s | 11.12.2026 20:00 UK (20:00 UK) | wyrenderowany, media wgrane, ocena 8 (do zaplanowania) |
 | 148 | 148-cable-car-night-rules | job rules (2nd person); kadry z banku; Kokoro am_michael; długi | 81.6 s | 12.12.2026 00:00 UK (19:00 ET dzień wcześniej) | wyrenderowany, media wgrane, ocena 8 (do zaplanowania) |
+| 149 | 149-gym-treadmill-alone | event (public place); kadry z banku; Kokoro am_michael; długi | 74.5 s | 12.12.2026 03:00 UK (22:00 ET dzień wcześniej) | wyrenderowany, media wgrane, ocena 8 (do zaplanowania) |
