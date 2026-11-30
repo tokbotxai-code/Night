@@ -54,8 +54,8 @@
    "post": 0.5,
    "shots": [
     {
-     "image_file": "52.jpg",
-     "motion": "pan_right"
+     "image_file": "41.jpg",
+     "motion": "slow_zoom_in"
     }
    ],
    "sfx": []
@@ -66,8 +66,8 @@
    "post": 0.5,
    "shots": [
     {
-     "image_file": "41.jpg",
-     "motion": "zoom_in"
+     "image_file": "52.jpg",
+     "motion": "slow_zoom_in"
     }
    ],
    "sfx": [
