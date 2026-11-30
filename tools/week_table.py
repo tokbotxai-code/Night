@@ -11,7 +11,7 @@ for n,i in enumerate(ids):
     os.makedirs(f'published/{i}',exist_ok=True)
     for f in ('cover.jpg','captions.srt','post.json'): shutil.copy(f'{o}/{f}',f'published/{i}/{f}')
     d=base+datetime.timedelta(days=n//3)
-    rows.append(f"| {i} | {d.day}.12.2026 {slots[n%3]} UK ({['19:00 ET','22:00 ET','20:00 UK'][n%3]}{' dzień wcześniej' if n%3<2 else ''}) | https://raw.githubusercontent.com/tokbotxai-code/Night/media/{i}/final.mp4 | {p['duration']:.1f} s | {s['voice']} | {p['caption']} | {p['tiktok_title']} | {p['firstCommentText']} | 8 |")
+    rows.append(f"| {i} | {d.day}.12.2026 {slots[n%3]} UK ({['19:00 ET','22:00 ET','20:00 UK'][n%3]}{' dzień wcześniej' if n%3<2 else ''}) | https://raw.githubusercontent.com/tokbotxai-code/Night/media/{i}/final.mp4 | {p['duration']:.1f} s | {s['voice']} | {p['caption'].replace('|','\\|')} | {p['tiktok_title'].replace('|','\\|')} | {p['firstCommentText']} | 8 |")
 h="""# Tydzień 2.12–8.12.2026: filmy do zaplanowania w Metricool
 
 Marka nightstories.tv (blogId 7593858), nigdy PepSafe. TikTok (z pierwszym komentarzem) i IG REEL jako DWA OSOBNE posty (IG minutę później, `firstCommentText` pusty przez pierwszy tydzień, `instagramData` REEL, isAiGenerated true). `isAigc: true`, PUBLIC_TO_EVERYONE, autoAddMusic false. Godziny UK (strefa marki Europe/London); zima, UK = UTC.
