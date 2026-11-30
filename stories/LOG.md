@@ -239,3 +239,4 @@ Każda seria: jeden narrator, jedno miejsce, motyw przewodni, odcinek urywa spra
 | 157 | 157-pond-skates-unfrozen | event (home); kadry z banku; Kokoro am_michael; długi | 80.8 s | 15.12.2026 00:00 UK (19:00 ET dzień wcześniej) | wyrenderowany, media wgrane, ocena 8 (do zaplanowania) |
 | 158 | 158-snowplow-night-rules | job rules (2nd person); kadry z banku; Kokoro am_michael; długi | 75.8 s | 15.12.2026 03:00 UK (22:00 ET dzień wcześniej) | wyrenderowany, media wgrane, ocena 8 (do zaplanowania) |
 | 156 | 156-carol-singers-count | event (home); kadry z banku; Kokoro bm_george; długi | 76.8 s | 14.12.2026 20:00 UK (20:00 UK) | wyrenderowany, media wgrane, ocena 8 (do zaplanowania) |
+| 159 | 159-electric-blanket-warm | object (home); kadry z banku; Kokoro bm_george; długi | 73.1 s | 15.12.2026 20:00 UK (20:00 UK) | wyrenderowany, media wgrane, ocena 8 (do zaplanowania) |
