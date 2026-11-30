@@ -49,18 +49,6 @@
    ]
   },
   {
-   "narration": "No one in our road had mentioned carol singers. No one rings doorbells here after dark.",
-   "pre": 0.1,
-   "post": 0.5,
-   "shots": [
-    {
-     "image_file": "32.jpg",
-     "motion": "pan_right"
-    }
-   ],
-   "sfx": []
-  },
-  {
    "narration": "They sang softly and perfectly in tune. My name rose in each line, like a bell.",
    "pre": 0.1,
    "post": 0.5,
@@ -79,7 +67,7 @@
    ]
   },
   {
-   "narration": "I counted them again. Eleven. Eleven lanterns, all burning with a green flame.",
+   "narration": "I counted again. Eleven lanterns, all burning with a green flame.",
    "pre": 0.1,
    "post": 0.5,
    "shots": [
@@ -91,40 +79,16 @@
    "sfx": []
   },
   {
-   "narration": "The song ended. They did not knock. They did not leave. They simply stood, facing my door.",
+   "narration": "The song ended. They did not knock. They did not leave.",
    "pre": 0.1,
    "post": 0.5,
    "shots": [
     {
-     "image_file": "63.jpg",
-     "motion": "pan_right"
+     "image_file": "62.jpg",
+     "motion": "slow_zoom_in"
     }
    ],
-   "sfx": [
-    {
-     "type": "riser",
-     "at": 0.0,
-     "until": "end"
-    }
-   ]
-  },
-  {
-   "narration": "I tiptoed back to the sitting room. Through the window, I could see the garden path. Empty.",
-   "pre": 0.1,
-   "post": 0.5,
-   "shots": [
-    {
-     "image_file": "32.jpg",
-     "motion": "zoom_in"
-    }
-   ],
-   "sfx": [
-    {
-     "type": "riser",
-     "at": 0.0,
-     "until": "end"
-    }
-   ]
+   "sfx": []
   },
   {
    "narration": "I went back to the spyhole. Twelve of them now.",
@@ -145,7 +109,7 @@
    ]
   },
   {
-   "narration": "Someone was missing from the road. The twelfth voice was coming from inside my hallway, behind me, singing a verse a little too late.",
+   "narration": "The twelfth voice was coming from inside my hallway, singing a verse a little too late.",
    "pre": 0.1,
    "post": 0.5,
    "shots": [
