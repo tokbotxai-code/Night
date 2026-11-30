@@ -233,3 +233,4 @@ Każda seria: jeden narrator, jedno miejsce, motyw przewodni, odcinek urywa spra
 | 150 | 150-parcel-locker-tonight | object (public place); kadry z banku; Kokoro bm_george; długi | 89.9 s | 12.12.2026 20:00 UK (20:00 UK) | wyrenderowany, media wgrane, ocena 8 (do zaplanowania) |
 | 151 | 151-crossing-wrong-person | event (street); kadry z banku; Kokoro am_michael; długi | 81.6 s | 13.12.2026 00:00 UK (19:00 ET dzień wcześniej) | wyrenderowany, media wgrane, ocena 8 (do zaplanowania) |
 | 152 | 152-cinema-back-of-head | event (public place); kadry z banku; Kokoro am_michael; długi | 82.4 s | 13.12.2026 03:00 UK (22:00 ET dzień wcześniej) | wyrenderowany, media wgrane, ocena 8 (do zaplanowania) |
+| 153 | 153-tram-depot-night-rules | job rules (2nd person); kadry z banku; Kokoro bm_george; długi | 86.2 s | 13.12.2026 20:00 UK (20:00 UK) | wyrenderowany, media wgrane, ocena 8 (do zaplanowania) |
