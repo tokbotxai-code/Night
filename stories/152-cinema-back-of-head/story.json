@@ -15,7 +15,7 @@
    "post": 0.5,
    "shots": [
     {
-     "image_file": "52.jpg",
+     "image_file": "58.jpg",
      "motion": "shake"
     }
    ],
@@ -36,7 +36,7 @@
    "post": 0.5,
    "shots": [
     {
-     "image_file": "53.jpg",
+     "image_file": "59.jpg",
      "motion": "slow_zoom_in"
     }
    ],
@@ -54,7 +54,7 @@
    "post": 0.5,
    "shots": [
     {
-     "image_file": "58.jpg",
+     "image_file": "32.jpg",
      "motion": "pan_right"
     }
    ],
@@ -66,7 +66,7 @@
    "post": 0.5,
    "shots": [
     {
-     "image_file": "59.jpg",
+     "image_file": "33.jpg",
      "motion": "zoom_in"
     }
    ],
@@ -84,7 +84,7 @@
    "post": 0.5,
    "shots": [
     {
-     "image_file": "52.jpg",
+     "image_file": "72.jpg",
      "motion": "slow_zoom_in"
     }
    ],
@@ -96,7 +96,7 @@
    "post": 0.5,
    "shots": [
     {
-     "image_file": "53.jpg",
+     "image_file": "73.jpg",
      "motion": "pan_right"
     }
    ],
@@ -114,7 +114,7 @@
    "post": 0.5,
    "shots": [
     {
-     "image_file": "68.jpg",
+     "image_file": "58.jpg",
      "motion": "zoom_in"
     }
    ],
@@ -132,7 +132,7 @@
    "post": 0.5,
    "shots": [
     {
-     "image_file": "52.jpg",
+     "image_file": "59.jpg",
      "motion": "shake"
     }
    ],
@@ -150,7 +150,7 @@
    "post": 0.5,
    "shots": [
     {
-     "image_file": "53.jpg",
+     "image_file": "32.jpg",
      "motion": "slow_zoom_in"
     }
    ],
@@ -162,7 +162,7 @@
    "post": 0.5,
    "shots": [
     {
-     "image_file": "58.jpg",
+     "image_file": "33.jpg",
      "motion": "pan_right"
     }
    ],
@@ -191,7 +191,7 @@
    "post": 0.5,
    "shots": [
     {
-     "image_file": "59.jpg",
+     "image_file": "72.jpg",
      "motion": "zoom_in"
     }
    ],
@@ -203,7 +203,7 @@
    "post": 0.5,
    "shots": [
     {
-     "image_file": "52.jpg",
+     "image_file": "73.jpg",
      "motion": "slow_zoom_in"
     }
    ],
@@ -239,7 +239,7 @@
    "post": 0.5,
    "shots": [
     {
-     "image_file": "52.jpg",
+     "image_file": "58.jpg",
      "motion": "zoom_in"
     }
    ],
