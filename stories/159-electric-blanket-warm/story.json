@@ -54,7 +54,7 @@
    "post": 0.5,
    "shots": [
     {
-     "image_file": "46.jpg",
+     "image_file": "52.jpg",
      "motion": "pan_right"
     }
    ],
@@ -66,7 +66,7 @@
    "post": 0.5,
    "shots": [
     {
-     "image_file": "47.jpg",
+     "image_file": "53.jpg",
      "motion": "zoom_in"
     }
    ],
@@ -84,7 +84,7 @@
    "post": 0.5,
    "shots": [
     {
-     "image_file": "46.jpg",
+     "image_file": "52.jpg",
      "motion": "zoom_in"
     }
    ],
@@ -120,7 +120,7 @@
    "post": 0.5,
    "shots": [
     {
-     "image_file": "46.jpg",
+     "image_file": "52.jpg",
      "motion": "pan_right"
     }
    ],
@@ -149,7 +149,7 @@
    "post": 0.5,
    "shots": [
     {
-     "image_file": "47.jpg",
+     "image_file": "53.jpg",
      "motion": "zoom_in"
     }
    ],
