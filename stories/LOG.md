@@ -225,3 +225,4 @@ Każda seria: jeden narrator, jedno miejsce, motyw przewodni, odcinek urywa spra
 | 142 | 142-laundromat-dryers | event (public place); kadry z banku; Kokoro am_michael; długi | 76.8 s | 10.12.2026 00:00 UK (19:00 ET dzień wcześniej) | wyrenderowany, media wgrane, ocena 8 (do zaplanowania) |
 | 143 | 143-radio-host-rules | job rules (2nd person); kadry z banku; Kokoro am_michael; długi | 77.3 s | 10.12.2026 03:00 UK (22:00 ET dzień wcześniej) | wyrenderowany, media wgrane, ocena 8 (do zaplanowania) |
 | 144 | 144-streetlamp-gate | event (street); kadry z banku; Kokoro bm_george; długi | 86.0 s | 10.12.2026 20:00 UK (20:00 UK) | wyrenderowany, media wgrane, ocena 8 (do zaplanowania) |
+| 145 | 145-pizza-tracker-inside | event (device); kadry z banku; Kokoro am_michael; długi | 76.1 s | 11.12.2026 00:00 UK (19:00 ET dzień wcześniej) | wyrenderowany, media wgrane, ocena 8 (do zaplanowania) |
