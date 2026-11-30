@@ -217,3 +217,11 @@ Każda seria: jeden narrator, jedno miejsce, motyw przewodni, odcinek urywa spra
 | 136 | 136-lifeguard-tower-whistle | event (place); kadry z banku; Qwen am_michael; długi | 84.8 s | 8.12.2026 00:00 UK (19:00 ET dzień wcześniej) | wyrenderowany, media wgrane, ocena 8 (do zaplanowania) |
 | 137 | 137-ice-cream-van-jingle | event (street); kadry z banku; Qwen bm_george; długi | 85.6 s | 8.12.2026 03:00 UK (22:00 ET dzień wcześniej) | wyrenderowany, media wgrane, ocena 8 (do zaplanowania) |
 | 138 | 138-night-cleaner-rules | job rules (2nd person); kadry z banku; Qwen am_michael; długi | 75.8 s | 8.12.2026 20:00 UK (20:00 UK) | wyrenderowany, media wgrane, ocena 8 (do zaplanowania) |
+
+## Tydzień 9–15.12 (produkcja 30.11; część 1: 9–10.12; planowanie w sesji z Metricool z stories/tydzien-2026-12-09.md)
+| 139 | 139-smart-speaker-goodnight | event (device); kadry z banku; Kokoro am_michael; długi | 80.1 s | 9.12.2026 00:00 UK (19:00 ET dzień wcześniej) | wyrenderowany, media wgrane, ocena 8 (do zaplanowania) |
+| 140 | 140-neighbor-waves-window | event (home); kadry z banku; Kokoro am_michael; długi | 77.1 s | 9.12.2026 03:00 UK (22:00 ET dzień wcześniej) | wyrenderowany, media wgrane, ocena 8 (do zaplanowania) |
+| 141 | 141-bus-spare-key | event (public place); kadry z banku; Kokoro bm_george; długi | 84.8 s | 9.12.2026 20:00 UK (20:00 UK) | wyrenderowany, media wgrane, ocena 8 (do zaplanowania) |
+| 142 | 142-laundromat-dryers | event (public place); kadry z banku; Kokoro am_michael; długi | 76.8 s | 10.12.2026 00:00 UK (19:00 ET dzień wcześniej) | wyrenderowany, media wgrane, ocena 8 (do zaplanowania) |
+| 143 | 143-radio-host-rules | job rules (2nd person); kadry z banku; Kokoro am_michael; długi | 77.3 s | 10.12.2026 03:00 UK (22:00 ET dzień wcześniej) | wyrenderowany, media wgrane, ocena 8 (do zaplanowania) |
+| 144 | 144-streetlamp-gate | event (street); kadry z banku; Kokoro bm_george; długi | 86.0 s | 10.12.2026 20:00 UK (20:00 UK) | wyrenderowany, media wgrane, ocena 8 (do zaplanowania) |
