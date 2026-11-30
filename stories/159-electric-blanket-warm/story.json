@@ -79,36 +79,6 @@
    ]
   },
   {
-   "narration": "In the hallway, the floorboards gave one soft creak.",
-   "pre": 0.1,
-   "post": 0.5,
-   "shots": [
-    {
-     "image_file": "40.jpg",
-     "motion": "slow_zoom_in"
-    }
-   ],
-   "sfx": []
-  },
-  {
-   "narration": "I checked the wardrobe. The bathroom. Behind the shower curtain. Nothing. Only the smell of my own washing powder.",
-   "pre": 0.1,
-   "post": 0.5,
-   "shots": [
-    {
-     "image_file": "41.jpg",
-     "motion": "pan_right"
-    }
-   ],
-   "sfx": [
-    {
-     "type": "riser",
-     "at": 0.0,
-     "until": "end"
-    }
-   ]
-  },
-  {
    "narration": "I came back to the bedroom. The dent was gone. The sheet had been smoothed flat, corner to corner.",
    "pre": 0.1,
    "post": 0.5,
@@ -145,19 +115,7 @@
    ]
   },
   {
-   "narration": "I stared at it for a long minute. Then I noticed the second pillow.",
-   "pre": 0.1,
-   "post": 0.5,
-   "shots": [
-    {
-     "image_file": "41.jpg",
-     "motion": "slow_zoom_in"
-    }
-   ],
-   "sfx": []
-  },
-  {
-   "narration": "It had a dent too. And a hair, long and grey, curled on the cotton.",
+   "narration": "The second pillow had a dent too, and a long grey hair on the cotton.",
    "pre": 0.1,
    "post": 0.5,
    "shots": [
