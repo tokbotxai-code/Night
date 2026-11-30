@@ -194,3 +194,26 @@ Każda seria: jeden narrator, jedno miejsce, motyw przewodni, odcinek urywa spra
 8. **Allotment 17** – ogródki działkowe; każdy rząd rośnie o tydzień do przodu względem kalendarza.
 9. **Night Ferry Crew** – pokładowy na promie, który zawija do portu, którego nie ma na mapie; pasażerów liczy się za każdym razem inaczej.
 10. **The Guest Room Log** – dziennik gości w domu, w którym nocuje się za darmo; wpisy kończą się podpisem następnego gościa, którym jest narrator.
+
+## Tydzień 2–8.12 (produkcja 30.11; planowanie w sesji „główna” z stories/tydzien-2026-12-02.md)
+| 118 | 118-yellow-hours-6 | event (series finale); kadry z banku; Qwen am_michael; długi | 79.2 s | 2.12.2026 00:00 UK (19:00 ET dzień wcześniej) | wyrenderowany, media wgrane, ocena 8 (do zaplanowania) |
+| 119 | 119-satnav-arrive | event (device); kadry z banku; Qwen am_michael; długi | 81.7 s | 2.12.2026 03:00 UK (22:00 ET dzień wcześniej) | wyrenderowany, media wgrane, ocena 8 (do zaplanowania) |
+| 120 | 120-last-train-stop | event (public place); kadry z banku; Qwen bm_george; długi | 79.7 s | 2.12.2026 20:00 UK (20:00 UK) | wyrenderowany, media wgrane, ocena 8 (do zaplanowania) |
+| 121 | 121-car-park-attendant-rules | job rules (2nd person); kadry z banku; Qwen am_michael; długi | 71.9 s | 3.12.2026 00:00 UK (19:00 ET dzień wcześniej) | wyrenderowany, media wgrane, ocena 8 (do zaplanowania) |
+| 122 | 122-tv-continue-watching | event (device); kadry z banku; Qwen am_michael; długi | 80.2 s | 3.12.2026 03:00 UK (22:00 ET dzień wcześniej) | wyrenderowany, media wgrane, ocena 8 (do zaplanowania) |
+| 123 | 123-charity-shop-coat | object (note); kadry z banku; Qwen bm_george; długi | 72.8 s | 3.12.2026 20:00 UK (20:00 UK) | wyrenderowany, media wgrane, ocena 8 (do zaplanowania) |
+| 124 | 124-baby-name-wall | event (home); kadry z banku; Qwen am_michael; długi | 73.4 s | 4.12.2026 00:00 UK (19:00 ET dzień wcześniej) | wyrenderowany, media wgrane, ocena 8 (do zaplanowania) |
+| 125 | 125-supermarket-self-checkout | event (public place); kadry z banku; Qwen am_michael; długi | 85.6 s | 4.12.2026 03:00 UK (22:00 ET dzień wcześniej) | wyrenderowany, media wgrane, ocena 8 (do zaplanowania) |
+| 126 | 126-chip-shop-queue | event (public place); kadry z banku; Qwen bm_george; długi | 82.1 s | 4.12.2026 20:00 UK (20:00 UK) | wyrenderowany, media wgrane, ocena 8 (do zaplanowania) |
+| 127 | 127-pool-caretaker-rules | job rules (2nd person); kadry z banku; Qwen am_michael; długi | 68.8 s | 5.12.2026 00:00 UK (19:00 ET dzień wcześniej) | wyrenderowany, media wgrane, ocena 8 (do zaplanowania) |
+| 128 | 128-cash-machine-balance | event (device); kadry z banku; Qwen am_michael; długi | 76.8 s | 5.12.2026 03:00 UK (22:00 ET dzień wcześniej) | wyrenderowany, media wgrane, ocena 8 (do zaplanowania) |
+| 129 | 129-phone-box-ringing | object (public place); kadry z banku; Qwen bm_george; długi | 73.3 s | 5.12.2026 20:00 UK (20:00 UK) | wyrenderowany, media wgrane, ocena 8 (do zaplanowania) |
+| 130 | 130-airplane-mode-text | event (device); kadry z banku; Qwen am_michael; długi | 79.7 s | 6.12.2026 00:00 UK (19:00 ET dzień wcześniej) | wyrenderowany, media wgrane, ocena 8 (do zaplanowania) |
+| 131 | 131-museum-night-guard | job rules (2nd person); kadry z banku; Qwen am_michael; długi | 74.5 s | 6.12.2026 03:00 UK (22:00 ET dzień wcześniej) | wyrenderowany, media wgrane, ocena 8 (do zaplanowania) |
+| 132 | 132-garden-gnome-moved | object (home); kadry z banku; Qwen bm_george; długi | 79.0 s | 6.12.2026 20:00 UK (20:00 UK) | wyrenderowany, media wgrane, ocena 8 (do zaplanowania) |
+| 133 | 133-delivery-driver-door | event (home); kadry z banku; Qwen am_michael; długi | 80.5 s | 7.12.2026 00:00 UK (19:00 ET dzień wcześniej) | wyrenderowany, media wgrane, ocena 8 (do zaplanowania) |
+| 134 | 134-school-corridor-bell | event (place); kadry z banku; Qwen am_michael; długi | 78.5 s | 7.12.2026 03:00 UK (22:00 ET dzień wcześniej) | wyrenderowany, media wgrane, ocena 8 (do zaplanowania) |
+| 135 | 135-landlord-spare-key | event (home); kadry z banku; Qwen bm_george; długi | 78.8 s | 7.12.2026 20:00 UK (20:00 UK) | wyrenderowany, media wgrane, ocena 8 (do zaplanowania) |
+| 136 | 136-lifeguard-tower-whistle | event (place); kadry z banku; Qwen am_michael; długi | 84.8 s | 8.12.2026 00:00 UK (19:00 ET dzień wcześniej) | wyrenderowany, media wgrane, ocena 8 (do zaplanowania) |
+| 137 | 137-ice-cream-van-jingle | event (street); kadry z banku; Qwen bm_george; długi | 85.6 s | 8.12.2026 03:00 UK (22:00 ET dzień wcześniej) | wyrenderowany, media wgrane, ocena 8 (do zaplanowania) |
+| 138 | 138-night-cleaner-rules | job rules (2nd person); kadry z banku; Qwen am_michael; długi | 75.8 s | 8.12.2026 20:00 UK (20:00 UK) | wyrenderowany, media wgrane, ocena 8 (do zaplanowania) |
