@@ -236,3 +236,4 @@ Każda seria: jeden narrator, jedno miejsce, motyw przewodni, odcinek urywa spra
 | 153 | 153-tram-depot-night-rules | job rules (2nd person); kadry z banku; Kokoro bm_george; długi | 86.2 s | 13.12.2026 20:00 UK (20:00 UK) | wyrenderowany, media wgrane, ocena 8 (do zaplanowania) |
 | 154 | 154-christmas-lights-footsteps | object (home); kadry z banku; Kokoro am_michael; długi | 84.9 s | 14.12.2026 00:00 UK (19:00 ET dzień wcześniej) | wyrenderowany, media wgrane, ocena 8 (do zaplanowania) |
 | 155 | 155-advent-door-twenty-five | object (home); kadry z banku; Kokoro am_michael; długi | 87.8 s | 14.12.2026 03:00 UK (22:00 ET dzień wcześniej) | wyrenderowany, media wgrane, ocena 8 (do zaplanowania) |
+| 157 | 157-pond-skates-unfrozen | event (home); kadry z banku; Kokoro am_michael; długi | 80.8 s | 15.12.2026 00:00 UK (19:00 ET dzień wcześniej) | wyrenderowany, media wgrane, ocena 8 (do zaplanowania) |
