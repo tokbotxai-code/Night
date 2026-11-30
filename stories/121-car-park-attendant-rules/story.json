@@ -1,0 +1,214 @@
+{
+ "id": "121-car-park-attendant-rules",
+ "title": "Job alert: night car park attendant 🅿️",
+ "tts": "qwen",
+ "voice": "am_michael",
+ "speed": 0.9,
+ "style_prompt": "dark blue cinematic night, faceless silhouette, fog, minimal interior, no text, no watermark",
+ "hook_text": "Job alert: you have been hired as the night attendant of Level Nine, Orchard Street Car Park.",
+ "hook_scenes": 1,
+ "hook_type": "job rules (2nd person)",
+ "scenes": [
+  {
+   "narration": "Job alert: you have been hired as the night attendant of Level Nine, Orchard Street Car Park.",
+   "pre": 0.1,
+   "post": 0.3,
+   "shots": [
+    {
+     "image_file": "70.jpg",
+     "motion": "shake"
+    }
+   ],
+   "sfx": [
+    {
+     "type": "hit",
+     "at": 0.0
+    },
+    {
+     "type": "vibrate",
+     "at": 0.5
+    }
+   ]
+  },
+  {
+   "narration": "Rule one. Your shift is midnight to six. Keep the booth light on at all times.",
+   "pre": 0.1,
+   "post": 0.5,
+   "shots": [
+    {
+     "image_file": "71.jpg",
+     "motion": "zoom_in"
+    }
+   ],
+   "sfx": []
+  },
+  {
+   "narration": "Rule two. Cars on Level Nine are never yours to touch. Cars do not need keys to leave.",
+   "pre": 0.1,
+   "post": 0.5,
+   "shots": [
+    {
+     "image_file": "44.jpg",
+     "motion": "slow_zoom_in"
+    }
+   ],
+   "sfx": [
+    {
+     "type": "drone",
+     "at": 0.0,
+     "until": "end"
+    }
+   ]
+  },
+  {
+   "narration": "Rule three. If an engine starts on its own, do not look at the car. Look at the barrier.",
+   "pre": 0.1,
+   "post": 0.5,
+   "shots": [
+    {
+     "image_file": "45.jpg",
+     "motion": "pan_right"
+    }
+   ],
+   "sfx": []
+  },
+  {
+   "narration": "Rule four. The ticket machine prints one ticket at three in the morning. Never read it, and never keep it.",
+   "pre": 0.1,
+   "post": 0.5,
+   "shots": [
+    {
+     "image_file": "38.jpg",
+     "motion": "zoom_in"
+    }
+   ],
+   "sfx": [
+    {
+     "type": "riser",
+     "at": 0.0,
+     "until": "end"
+    }
+   ]
+  },
+  {
+   "narration": "Rule five. If you hear someone say, can you help me find my car, answer only if they call you by your name.",
+   "pre": 0.1,
+   "post": 0.5,
+   "shots": [
+    {
+     "image_file": "70.jpg",
+     "motion": "slow_zoom_in"
+    }
+   ],
+   "sfx": [
+    {
+     "type": "drone",
+     "at": 0.0,
+     "until": "end"
+    }
+   ]
+  },
+  {
+   "narration": "Rule six. There is no Level Ten. If the lift stops there, close your eyes until it moves again.",
+   "pre": 0.1,
+   "post": 0.5,
+   "shots": [
+    {
+     "image_file": "71.jpg",
+     "motion": "zoom_in"
+    }
+   ],
+   "sfx": []
+  },
+  {
+   "narration": "Rule seven. At five in the morning a driver will ask you how long he has been parked. Tell him the truth.",
+   "pre": 0.1,
+   "post": 0.5,
+   "shots": [
+    {
+     "image_file": "44.jpg",
+     "motion": "slow_zoom_in"
+    }
+   ],
+   "sfx": [
+    {
+     "type": "riser",
+     "at": 0.0,
+     "until": "end"
+    }
+   ]
+  },
+  {
+   "narration": "Rule eight. The truth is, you have not been parked for long, but you are not the one who is leaving.",
+   "pre": 0.1,
+   "post": 0.5,
+   "shots": [
+    {
+     "image_file": "45.jpg",
+     "motion": "pan_right"
+    }
+   ],
+   "sfx": [
+    {
+     "type": "drone",
+     "at": 0.0,
+     "until": "end"
+    }
+   ]
+  },
+  {
+   "narration": "Rule nine. Do not tell the day attendant what you saw. He already knows. He used to have your booth.",
+   "pre": 0.1,
+   "post": 0.5,
+   "shots": [
+    {
+     "image_file": "38.jpg",
+     "motion": "zoom_in"
+    }
+   ],
+   "sfx": [
+    {
+     "type": "hit",
+     "at": 0.0
+    }
+   ]
+  },
+  {
+   "narration": "So tell me. Do you take the job, or walk away?",
+   "pre": 0.1,
+   "post": 0.6,
+   "shots": [
+    {
+     "black": true
+    }
+   ],
+   "sfx": [],
+   "overlays": [
+    {
+     "kind": "choice",
+     "text": "TAKE JOB  or  WALK AWAY",
+     "at_word": "so",
+     "until": "end"
+    }
+   ]
+  },
+  {
+   "narration": "",
+   "pre": 0.1,
+   "post": 0.5,
+   "shots": [
+    {
+     "image_file": "70.jpg",
+     "motion": "zoom_in"
+    }
+   ],
+   "sfx": []
+  }
+ ],
+ "post": {
+  "caption": "Job alert: we're looking for a night attendant 🇺🇸🇬🇧 Rule one, keep the booth light on… 🅿️ A: take the job or B: walk away? Comment A or B 👇 Want a Part 2? Comment YES #horrortok #storytime #horrorstoriestok #scarystories #fyp",
+  "tiktok_title": "Job alert: night car park attendant 🅿️",
+  "firstCommentText": "Would you take the job? 👇",
+  "cover_ms": 1500
+ }
+}
