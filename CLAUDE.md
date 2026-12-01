@@ -1,6 +1,6 @@
 # Night: zasady kanału (krótka wersja od 1.12.2026)
 
-Kanał TikTok (+ IG Reels) z **oryginalnymi** horror stories po angielsku, rynek USA/UK. Format faceless 9:16, **61–90 s** (krótki test 30–45 s: jeden film dziennie), lektor Kokoro, tła AI, napisy. Ustawienia techniczne w `channel.json`. Szczegóły formatu `story.json`, struktury filmu, stylu serii i historii decyzji: `docs/archiwum-claude-2026-12-01.md`.
+Kanał TikTok (+ IG Reels) z **oryginalnymi** horror stories po angielsku, rynek USA/UK. Format faceless 9:16, **61–90 s** (krótki test 30–45 s: jeden film dziennie), lektor Kokoro, tła AI, napisy. Ustawienia techniczne w `channel.json`.
 
 ## Marka i kanały
 - **Tylko marka nightstories.tv, Metricool blogId 7593858** (strefa Europe/London). Nigdy pepsafe.info (7506075). Gdy marki lub TikToka brak: zatrzymaj się i zgłoś. TikTok (@nightstories.tv) + Instagram REEL w jednym poście Metricool (IG +1 min, `isAiGenerated: true`, `showReelOnFeed: true`, **bez firstCommentText na IG**). Facebook tylko gdy jest w `networksData`.
@@ -26,5 +26,5 @@ Kanał TikTok (+ IG Reels) z **oryginalnymi** horror stories po angielsku, rynek
 - **Raportuj dokładnie, co sprawdzono:** „w całości” / „próbka (jaka)” / „nie sprawdzano”. Nie pisz „sprawdzone” o całości, gdy sprawdziłeś próbkę. Nowe narzędzie pomiarowe najpierw testuj na przypadkach o znanym wyniku.
 - Zero „na później”: zauważony błąd naprawiasz od razu. Wada przed publikacją = naprawa przed publikacją.
 - Repo publiczne: bez sekretów, bez force-push, w commitach NIE dodawaj `Co-Authored-By` z modelem ani `Claude-Session` ani wzmianek o narzędziach.
-- Marki osobno: PepSafe, Night, NovoPix/FridgeBite nigdy się nie mieszają. Pełna stara wersja tego pliku: `docs/archiwum-claude-2026-12-01.md` (zaglądaj tylko gdy czegoś brakuje).
+- Marki osobno: PepSafe, Night, NovoPix/FridgeBite nigdy się nie mieszają.
 
