@@ -14,6 +14,8 @@ Kanał TikTok (+ IG Reels) z **oryginalnymi** horror stories po angielsku, rynek
 - Opis: pierwsza linijka urwana w pół zdania z 1–2 emotkami, pytanie A/B, „Want a Part 2? Comment YES 👇” (nigdy dat), dokładnie 5 hashtagów (`#horrortok #storytime #horrorstoriestok #scarystories #fyp`).
 - Seria: jedna naraz, 4–6 odcinków, „Post N |”. Wariant „instrukcja pracy” raz na 3–4 filmy. Głosowanie A/B domykamy w następnej części.
 
+- **Grafika marki (od 2.12):** logo Night to czerwono-czarny obraz z popękanym telewizorem CRT i napisem „nightstories.tv” (awatar TikToka/IG @nightstories.tv; kolory czerń i czerwień, nie żółty księżyc). Przed zrobieniem jakiejkolwiek grafiki najpierw pobierz i obejrzyj żywy profil (`curl` strony TikToka, pole `avatarLarger`), potem rób spójnie z nim. „nightstories.tv” to nazwa marki, nie potwierdzona strona www.
+
 ## Produkcja
 - `python3 tools/check_story.py stories/<id>/story.json` (kod 1 = popraw), potem `python3 tools/render_check.py <id>` jako zadanie w tle (Bash `run_in_background`, **nie** `&`/`nohup`), jeden film naraz. Render jest wznawialny; niedokończony `final.mp4` nie idzie do planu. Długość 61–90 s, obejrzyj arkusz klatek (`output/<id>/sheet.jpg`): bez czarnych kadrów, bez niepasujących miejsc (np. pralnia przy opisie wagonów), napisy poza dolnymi 20% i prawym pasem 120 px. Kod 3/4 = film nie idzie do planu.
 - Ocena strachu 1–10; minimum 8 (cel 9). Poniżej 8: popraw (max 3 razy), a jak nadal poniżej, nie publikuj. Już zaplanowanych filmów nie renderuj ponownie ani nie edytuj bez potrzeby naprawy.
