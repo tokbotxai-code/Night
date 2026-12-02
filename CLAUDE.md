@@ -3,7 +3,7 @@
 Kanał TikTok (+ IG Reels) z **oryginalnymi** horror stories po angielsku, rynek USA/UK. Format faceless 9:16, **61–90 s** (krótki test 30–45 s: jeden film dziennie), lektor Kokoro, tła AI, napisy. Ustawienia techniczne w `channel.json`.
 
 ## Marka i kanały
-- **Tylko marka nightstories.tv, Metricool blogId 7593858** (strefa Europe/London). Nigdy pepsafe.info (7506075). Gdy marki lub TikToka brak: zatrzymaj się i zgłoś. TikTok (@nightstories.tv) + Instagram REEL w jednym poście Metricool (IG +1 min, `isAiGenerated: true`, `showReelOnFeed: true`, **bez firstCommentText na IG**). Facebook tylko gdy jest w `networksData`.
+- **Tylko marka nightstories.tv, Metricool blogId 7593858** (strefa Europe/London). Nigdy pepsafe.info (7506075). Gdy marki lub TikToka brak: zatrzymaj się i zgłoś. TikTok (@nightstories.tv) + Instagram REEL w jednym poście Metricool (IG +1 min, `isAiGenerated: true`, `showReelOnFeed: true`, **bez firstCommentText na IG**). Facebook tylko gdy jest w `networksData`. **YouTube (od 2.12):** kanał @thenightstoriestv; Shorts dodajemy w Metricool dopiero po sprawdzeniu `getBrandSettings`, że YouTube jest podłączony (ten sam film 9:16, `youtubeData` wg dokumentacji narzędzia).
 - TikTok: `tiktokData` `{title, privacyOption: PUBLIC_TO_EVERYONE, isAigc: true, autoAddMusic: false}`, bez okładki. Pierwszy komentarz tylko na TikToku.
 - Sloty: 3 filmy dziennie (19:00 ET, 22:00 ET przeliczone na Europe/London, 20:00 UK). Godzin nie zmieniaj bez właściciela. Nigdy nie planuj ponownie filmu już opublikowanego (sprawdź `getScheduledPosts` 14 dni wstecz).
 - Wideo NIE trafia do historii repo: `python3 tools/upload_media.py <id>` (branch `media`), URL `https://raw.githubusercontent.com/tokbotxai-code/Night/media/<id>/final.mp4` w `createScheduledPost`.
