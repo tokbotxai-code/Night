@@ -20,6 +20,7 @@ Kanał TikTok (+ IG Reels) z **oryginalnymi** horror stories po angielsku, rynek
 
 ## Produkcja
 - `python3 tools/check_story.py stories/<id>/story.json` (kod 1 = popraw), potem `python3 tools/render_check.py <id>` jako zadanie w tle (Bash `run_in_background`, **nie** `&`/`nohup`), jeden film naraz. Render jest wznawialny; niedokończony `final.mp4` nie idzie do planu. Długość 61–90 s, obejrzyj arkusz klatek (`output/<id>/sheet.jpg`): bez czarnych kadrów, bez niepasujących miejsc (np. pralnia przy opisie wagonów), napisy poza dolnymi 20% i prawym pasem 120 px. Kod 3/4 = film nie idzie do planu.
+- Przed końcem pracy: `getScheduledPosts` 3 dni wstecz (ERROR, brakująca sieć) i kanał YouTube na żywo: `node tools/yt-audit.js UCw1QAkosmNQboWx3ASYCwbQ` (kod 1 = duplikat). PUBLISHED w Metricool nie dowodzi jakości filmu na platformie.
 - Ocena strachu 1–10; minimum 8 (cel 9). Poniżej 8: popraw (max 3 razy), a jak nadal poniżej, nie publikuj. Już zaplanowanych filmów nie renderuj ponownie ani nie edytuj bez potrzeby naprawy.
 - Bank kadrów `stories/_bank/`; po zaplanowaniu wiersz w `stories/LOG.md`. Autopilot pracuje na `night-autopilot`, po pushu `git push origin HEAD:main`.
 
