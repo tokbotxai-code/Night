@@ -1,16 +1,16 @@
 # Night: zasady kanału (krótka wersja od 1.12.2026)
 
-Kanał TikTok (+ IG Reels) z **oryginalnymi** horror stories po angielsku, rynek USA/UK. Format faceless 9:16, **61–90 s** (krótki test 30–45 s: jeden film dziennie), lektor Kokoro, tła AI, napisy. Ustawienia techniczne w `channel.json`.
+Kanał TikTok (+ IG Reels) z **oryginalnymi** horror stories po angielsku, rynek USA/UK. Format faceless 9:16, **25–40 s** (od 8.12.2026), lektor Kokoro, tła AI, napisy. Ustawienia techniczne w `channel.json`.
 
 ## Marka i kanały
-- **Tylko marka nightstories.tv, Metricool blogId 7593858** (strefa Europe/London). Nigdy pepsafe.info (7506075). Gdy marki lub TikToka brak: zatrzymaj się i zgłoś. TikTok (@nightstories.tv) + Instagram REEL w jednym poście Metricool (IG +1 min, `isAiGenerated: true`, `showReelOnFeed: true`, **bez firstCommentText na IG**). Facebook tylko gdy jest w `networksData`. **YouTube (od 2.12):** kanał @thenightstoriestv; Shorts dodajemy w Metricool dopiero po sprawdzeniu `getBrandSettings`, że YouTube jest podłączony (ten sam film 9:16, `youtubeData` wg dokumentacji narzędzia).
+- **Tylko marka nightstories.tv, Metricool blogId 7593858** (strefa Europe/London). Nigdy pepsafe.info (7506075). Gdy marki lub TikToka brak: zatrzymaj się i zgłoś. TikTok (@nightstories.tv) + Instagram REEL w jednym poście Metricool (IG +1 min, `isAiGenerated: true`, `showReelOnFeed: true`, **bez firstCommentText na IG**). Facebook tylko gdy jest w `networksData`. **YouTube (od 2.12; tytuł od 8.12: strach w pierwszych słowach, bez lokalnych słów, `post.youtube_title` + 2–3 hashtagi z #shorts #horrorstories #scarystories):** kanał @thenightstoriestv; Shorts dodajemy w Metricool dopiero po sprawdzeniu `getBrandSettings`, że YouTube jest podłączony (ten sam film 9:16, `youtubeData` wg dokumentacji narzędzia).
 - TikTok: `tiktokData` `{title, privacyOption: PUBLIC_TO_EVERYONE, isAigc: true, autoAddMusic: false}`, bez okładki. Pierwszy komentarz tylko na TikToku.
 - Sloty: 3 filmy dziennie (19:00 ET, 22:00 ET przeliczone na Europe/London, 20:00 UK). Godzin nie zmieniaj bez właściciela. Nigdy nie planuj ponownie filmu już opublikowanego (sprawdź `getScheduledPosts` 14 dni wstecz).
 - Wideo NIE trafia do historii repo: `python3 tools/upload_media.py <id>` (branch `media`), URL `https://raw.githubusercontent.com/tokbotxai-code/Night/media/<id>/final.mp4` w `createScheduledPost`.
 
 ## Treść (twarde zasady)
 - Tylko oryginalne historie; „true story”/storytime wolno, ale fikcja: bez prawdziwych osób, zbrodni, miejsc i marek, bez zmyślonych „dowodów”. Bez gore, krwi, samookaleczeń, przemocy wobec dzieci i zwierząt, treści seksualnych. Strach sugestią. Oznaczenie AI zawsze.
-- Narracja 1. osoba, czas przeszły, krótkie zdania, 160–200 słów. Godziny słownie („3:23 in the morning”), **bez a.m./p.m.** Hook = pierwsze zdanie lektora = `hook_text`, z konkretną godziną; nie powtarzaj cudzych hooków (np. 3:07 / „wszystkie telefony”).
+- Narracja 1. osoba, czas przeszły, krótkie zdania, 60–100 słów. Godziny słownie („3:23 in the morning”), **bez a.m./p.m.** Hook 3–5 słów z godziną = pierwsze zdanie lektora = `hook_text` (widać go jako jedyną warstwę napisów: jedno animowane słowo na środku kadru); koniec zapętlony (ostatni kadr = pierwszy) i pytanie „What would you do?"; zmiana obrazu co 2–4 s; `whisper`/`silence_before` w scenie zwrotu, cicha muzyka tła; nie powtarzaj cudzych hooków (np. 3:07 / „wszystkie telefony”).
 - Opis: pierwsza linijka urwana w pół zdania z 1–2 emotkami, pytanie A/B, „Want a Part 2? Comment YES 👇” (nigdy dat), dokładnie 5 hashtagów (`#horrortok #storytime #horrorstoriestok #scarystories #fyp`).
 - Seria: jedna naraz, 4–6 odcinków, „Post N |”. Wariant „instrukcja pracy” raz na 3–4 filmy. Głosowanie A/B domykamy w następnej części.
 
@@ -19,7 +19,7 @@ Kanał TikTok (+ IG Reels) z **oryginalnymi** horror stories po angielsku, rynek
 - **YouTube Night:** kanał @thenightstoriestv, https://www.youtube.com/channel/UCw1QAkosmNQboWx3ASYCwbQ (sprawdzony 2.12; w planie na razie tylko TikTok + IG).
 
 ## Produkcja
-- `python3 tools/check_story.py stories/<id>/story.json` (kod 1 = popraw), potem `python3 tools/render_check.py <id>` jako zadanie w tle (Bash `run_in_background`, **nie** `&`/`nohup`), jeden film naraz. Render jest wznawialny; niedokończony `final.mp4` nie idzie do planu. Długość 61–90 s, obejrzyj arkusz klatek (`output/<id>/sheet.jpg`): bez czarnych kadrów, bez niepasujących miejsc (np. pralnia przy opisie wagonów), napisy poza dolnymi 20% i prawym pasem 120 px. Kod 3/4 = film nie idzie do planu.
+- `python3 tools/check_story.py stories/<id>/story.json` (kod 1 = popraw), potem `python3 tools/render_check.py <id>` jako zadanie w tle (Bash `run_in_background`, **nie** `&`/`nohup`), jeden film naraz. Render jest wznawialny; niedokończony `final.mp4` nie idzie do planu. Długość 25–40 s, obejrzyj arkusz klatek (`output/<id>/sheet.jpg`): bez czarnych kadrów, bez niepasujących miejsc (np. pralnia przy opisie wagonów), napisy poza dolnymi 20% i prawym pasem 120 px. Kod 3/4 = film nie idzie do planu.
 - Przed końcem pracy: `getScheduledPosts` 3 dni wstecz (ERROR, brakująca sieć) i kanał YouTube na żywo: `node tools/yt-audit.js UCw1QAkosmNQboWx3ASYCwbQ` (kod 1 = duplikat). PUBLISHED w Metricool nie dowodzi jakości filmu na platformie.
 - Ocena strachu 1–10; minimum 8 (cel 9). Poniżej 8: popraw (max 3 razy), a jak nadal poniżej, nie publikuj. Już zaplanowanych filmów nie renderuj ponownie ani nie edytuj bez potrzeby naprawy.
 - Bank kadrów `stories/_bank/`; po zaplanowaniu wiersz w `stories/LOG.md`. Autopilot pracuje na `night-autopilot`, po pushu `git push origin HEAD:main`.

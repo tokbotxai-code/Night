@@ -2,7 +2,7 @@
 """Render one story with all gates, in one resumable command.
 
 Usage: python3 tools/render_check.py <id> [--skip-render] [--upload]
-Steps: check_story.py -> make_video.py (skipped with --skip-render) -> ffprobe length (61-90 s)
+Steps: check_story.py -> make_video.py (skipped with --skip-render) -> ffprobe length (25-40 s)
        -> contact sheet output/<id>/sheet.jpg (5x3) -> dark-frame detection -> optional upload.
 Exit codes: 0 ok, 1 story check failed, 2 render failed, 3 length out of range, 4 too many dark frames.
 Run it as a managed background task (not with &/nohup). Re-running after a crash reuses the cached voice-over.
@@ -14,7 +14,7 @@ from pathlib import Path
 from PIL import Image, ImageStat
 
 ROOT = Path(__file__).resolve().parent.parent
-MIN_S, MAX_S = 61.0, 90.0
+MIN_S, MAX_S = 25.0, 40.0
 DARK_MEAN = 14      # 0-255 mean luma below this = "almost black" tile
 MAX_DARK = 2        # allowed almost-black tiles (the deliberate black cut before the twist)
 

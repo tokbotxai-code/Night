@@ -1,0 +1,155 @@
+{
+ "id": "181-thirteen-steps",
+ "title": "Footsteps on my stairs at 3:23",
+ "tts": "kokoro",
+ "voice": "am_michael",
+ "speed": 0.9,
+ "style_prompt": "dark cinematic night, deep shadows, sharp detail, faceless, no text, no watermark",
+ "hook_text": "3:23 in the morning.",
+ "hook_type": "event (home)",
+ "scenes": [
+  {
+   "narration": "3:23 in the morning.",
+   "pre": 0.1,
+   "post": 0.4,
+   "shots": [
+    {
+     "image_file": "78.jpg",
+     "motion": "shake"
+    }
+   ],
+   "sfx": [
+    {
+     "type": "hit",
+     "at": 0.0
+    }
+   ]
+  },
+  {
+   "narration": "I woke up to someone walking up my stairs. Slow steps. One at a time.",
+   "pre": 0.1,
+   "post": 0.4,
+   "shots": [
+    {
+     "image_file": "36.jpg",
+     "motion": "slow_zoom_in"
+    },
+    {
+     "image_file": "37.jpg",
+     "motion": "zoom_in"
+    }
+   ],
+   "sfx": []
+  },
+  {
+   "narration": "I live alone. My stairs have thirteen steps, and I counted every single one.",
+   "pre": 0.1,
+   "post": 0.4,
+   "shots": [
+    {
+     "image_file": "32.jpg",
+     "motion": "pan_right"
+    },
+    {
+     "image_file": "40.jpg",
+     "motion": "slow_zoom_in"
+    }
+   ],
+   "sfx": [
+    {
+     "type": "heartbeat",
+     "at": 0.0,
+     "until": "end"
+    }
+   ]
+  },
+  {
+   "narration": "The steps stopped outside my door. The handle turned, very softly.",
+   "pre": 0.1,
+   "post": 0.5,
+   "shots": [
+    {
+     "image_file": "41.jpg",
+     "motion": "zoom_in"
+    },
+    {
+     "image_file": "78.jpg",
+     "motion": "slow_zoom_in"
+    }
+   ],
+   "sfx": [
+    {
+     "type": "creak",
+     "at": 0.0
+    }
+   ]
+  },
+  {
+   "narration": "Then a whisper said, you were not supposed to wake up.",
+   "pre": 0.2,
+   "post": 0.6,
+   "whisper": true,
+   "silence_before": 1.1,
+   "shots": [
+    {
+     "image_file": "79.jpg",
+     "motion": "slow_zoom_in"
+    },
+    {
+     "image_file": "37.jpg",
+     "motion": "zoom_out"
+    }
+   ],
+   "sfx": [
+    {
+     "type": "hit",
+     "at": 0.0
+    }
+   ]
+  },
+  {
+   "narration": "It was my own voice, and it came from under my bed.",
+   "pre": 0.1,
+   "post": 0.5,
+   "shots": [
+    {
+     "image_file": "40.jpg",
+     "motion": "zoom_in"
+    },
+    {
+     "image_file": "41.jpg",
+     "motion": "shake"
+    }
+   ],
+   "sfx": []
+  },
+  {
+   "narration": "Now I count the steps every night. What would you do?",
+   "pre": 0.1,
+   "post": 0.8,
+   "shots": [
+    {
+     "image_file": "36.jpg",
+     "motion": "slow_zoom_in"
+    },
+    {
+     "image_file": "78.jpg",
+     "motion": "zoom_in"
+    }
+   ],
+   "sfx": []
+  }
+ ],
+ "post": {
+  "caption": "3:23 in the morning I woke up to someone climbing my stairs… 👣 A: open the door or B: hide? 👣 Comment A or B 👇 Want a Part 2? Comment YES 👇 #horrortok #storytime #horrorstoriestok #scarystories #fyp",
+  "tiktok_title": "Footsteps on my stairs at 3:23 👣",
+  "firstCommentText": "What would you do? 👇",
+  "youtube_title": "Terrifying footsteps climbed my stairs at 3:23 #shorts #horrorstories #scarystories",
+  "youtube_hashtags": [
+   "#shorts",
+   "#horrorstories",
+   "#scarystories"
+  ],
+  "cover_ms": 1500
+ }
+}

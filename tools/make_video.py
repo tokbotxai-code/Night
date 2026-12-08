@@ -36,7 +36,7 @@ ROOT = Path(__file__).resolve().parent.parent
 FONT_DIR = ROOT / "assets" / "fonts"
 W, H, FPS = 1080, 1920, 30
 SR = sfx.SR
-MIN_LEN, MAX_LEN = 61.0, 180.0
+MIN_LEN, MAX_LEN = 25.0, 40.0
 
 CA_FILE = next((p for p in (os.environ.get("SSL_CERT_FILE"), os.environ.get("REQUESTS_CA_BUNDLE"),
                             "/root/.ccr/ca-bundle.crt") if p and os.path.exists(p)), None)
@@ -393,8 +393,9 @@ def grade(img, size):
     l, t = (img.width - tw) // 2, (img.height - th) // 2
     img = img.crop((l, t, l + tw, t + th))
     img = ImageEnhance.Color(img).enhance(0.45)
-    img = ImageEnhance.Contrast(img).enhance(1.18)
-    img = ImageEnhance.Brightness(img).enhance(0.8)
+    img = img.filter(ImageFilter.UnsharpMask(radius=2.2, percent=160, threshold=2))
+    img = ImageEnhance.Contrast(img).enhance(1.28)
+    img = ImageEnhance.Brightness(img).enhance(0.88)
     a = np.asarray(img).astype(np.float32)
     a *= np.array([0.92, 1.0, 1.08])  # cold teal-blue cast
     yy, xx = np.mgrid[0:th, 0:tw]
@@ -428,33 +429,16 @@ def text_block(text, fnt, max_w, fill=(255, 255, 255), stroke=8, stroke_fill=(0,
     return img
 
 
-def caption_img(words, active, s):
-    """One caption chunk, active word highlighted, TikTok style."""
-    fnt = font("display", int(82 * s))
-    stroke = int(8 * s)
+def caption_img(word, s, size=150):
+    """One caption word, big, centred in the frame (single caption layer)."""
+    fnt = font("display", int(size * s))
+    stroke = int(10 * s)
     d = ImageDraw.Draw(Image.new("RGBA", (1, 1)))
-    space = d.textlength(" ", font=fnt)
-    widths = [d.textlength(w_, font=fnt) for w_ in words]
-    max_w = (W - 160) * s
-    lines, cur, cw = [], [], 0
-    for i, wd in enumerate(widths):
-        if cur and cw + space + wd > max_w:
-            lines.append(cur)
-            cur, cw = [], 0
-        cw += (space if cur else 0) + wd
-        cur.append(i)
-    lines.append(cur)
+    wd = d.textlength(word, font=fnt)
     asc, desc = fnt.getmetrics()
-    lh = asc + desc
-    img = Image.new("RGBA", (int(max_w + 2 * stroke), lh * len(lines) + 2 * stroke), (0, 0, 0, 0))
-    dr = ImageDraw.Draw(img)
-    for li, idxs in enumerate(lines):
-        lw = sum(widths[i] for i in idxs) + space * (len(idxs) - 1)
-        x = (img.width - lw) / 2
-        for i in idxs:
-            col = (255, 214, 0) if i == active else (255, 255, 255)
-            dr.text((x, stroke + li * lh), words[i], font=fnt, fill=col, stroke_width=stroke, stroke_fill=(0, 0, 0))
-            x += widths[i] + space
+    img = Image.new("RGBA", (int(wd + 2 * stroke + 6), asc + desc + 2 * stroke), (0, 0, 0, 0))
+    ImageDraw.Draw(img).text((stroke + 3, stroke), word, font=fnt, fill=(255, 255, 255),
+                             stroke_width=stroke, stroke_fill=(150, 0, 12))
     return img
 
 
@@ -599,27 +583,44 @@ def build(story_path, out_root, preview, offline, allow_any_length):
     n = int((total + 0.5) * SR)
     mix = np.zeros(n, np.float32)
 
-    def place(sig, at, gain):
+    bed = np.zeros(n, np.float32)  # ambience + quiet music: ducked to silence before the twist
+
+    def place(sig, at, gain, buf=None):
+        buf = mix if buf is None else buf
         i = int(at * SR)
         e = min(n, i + len(sig))
         if i < n:
-            mix[i:e] += sig[: e - i] * gain
+            buf[i:e] += sig[: e - i] * gain
 
     rt = sfx.room_tone(n / SR + 1)[:n]
-    mix += rt * 0.035
+    bed += rt * 0.035
+    if story.get("music", True):  # very quiet dark drone under the whole film
+        place(sfx.drone(total + 0.5), 0.0, 0.09, bed)
     hits = []
     for scn in scenes:
         if len(scn["audio"]):
-            v = sfx.reverb(scn["audio"], 0.7, 0.1, 4000)
-            place(v / (np.max(np.abs(v)) + 1e-9) * 0.9, scn["narr_start"], 1.0)
+            whisper = scn["cfg"].get("whisper", False)
+            v = sfx.reverb(scn["audio"], 0.9 if whisper else 0.7, 0.22 if whisper else 0.1, 3000 if whisper else 4000)
+            place(v / (np.max(np.abs(v)) + 1e-9) * (0.6 if whisper else 0.9), scn["narr_start"], 1.0)
+        sil = scn["cfg"].get("silence_before")
+        if sil:  # dead silence (no ambience, no music) just before this scene's first word
+            i0, i1 = int(max(0, scn["narr_start"] - float(sil)) * SR), int(scn["narr_start"] * SR)
+            env = np.ones(n, np.float32)
+            env[i0:i1] = 0.0
+            f = int(0.25 * SR)
+            env[max(0, i0 - f):i0] = np.linspace(1, 0, min(f, i0))
+            env[i1:i1 + f] = np.linspace(0, 1, len(env[i1:i1 + f]))
+            bed *= env
         for fx in scn["cfg"].get("sfx", []):
             at = resolve(scn, fx)
             until = resolve_until(scn, fx, at)
             dur = max(0.3, (until - at) if until else 2.0)
             sig = sfx.EFFECTS[fx["type"]](dur)
-            place(sig, at, sfx.DEFAULT_GAIN[fx["type"]] * fx.get("gain", 1.0))
+            place(sig, at, sfx.DEFAULT_GAIN[fx["type"]] * fx.get("gain", 1.0),
+                  mix if fx["type"] in ("hit", "knock3", "vibrate") else bed)
             if fx["type"] in ("hit", "knock3"):
                 hits.append(at)
+    mix = mix + bed
     mix = np.tanh(mix * 1.1) / np.tanh(1.1)
     raw_wav, wav = cache / "mix_raw.wav", out / "audio.wav"
     with wave.open(str(raw_wav), "wb") as wf:
@@ -655,9 +656,6 @@ def build(story_path, out_root, preview, offline, allow_any_length):
         arr = np.asarray(img)
         overlays.append((a, b, arr, (fw - arr.shape[1]) // 2 if x is None else x, y))
 
-    hook_scenes = story.get("hook_scenes", 2)
-    if story.get("hook_text"):
-        add(hook_img(story["hook_text"], s), 0.0, scenes[min(hook_scenes, len(scenes)) - 1]["end"], y=int(190 * s))
     for scn in scenes:
         for ov in scn["cfg"].get("overlays", []):
             a = resolve(scn, ov)
@@ -692,27 +690,12 @@ def build(story_path, out_root, preview, offline, allow_any_length):
             raw = text[i:j]
             cursor = j
             toks.append((a, d, raw.strip(".,!?:;\"").upper(), raw[-1:] in ".,!?:;"))
-        chunk = []
-        for tok in toks:
-            chunk.append(tok)
-            if len(chunk) == 3 or tok[3]:
-                caps.append(chunk)
-                chunk = []
-        if chunk:
-            caps.append(chunk)
-    cap_frames = []  # (a, b, [(wa, wb, img)])
-    for ci, ch in enumerate(caps):
-        a = ch[0][0]
-        last_end = ch[-1][0] + ch[-1][1]
-        nxt = caps[ci + 1][0][0] if ci + 1 < len(caps) else total
-        b = min(nxt, last_end + 0.6)
-        words = [w_ for _, _, w_, _ in ch]
-        variants = []
-        for k, (wa, wd, _, _) in enumerate(ch):
-            wb = ch[k + 1][0] if k + 1 < len(ch) else b
-            variants.append((wa, wb, np.asarray(caption_img(words, k, s))))
-        cap_frames.append((a, b, variants))
-    cap_y = int(1290 * s)
+        for k, tok in enumerate(toks):
+            wa = tok[0]
+            nxt = toks[k + 1][0] if k + 1 < len(toks) else scn["narr_end"] + 0.2
+            caps.append((wa, min(nxt, wa + tok[1] + 0.45), tok[2]))
+    cap_frames = [(a, b, np.asarray(caption_img(w_, s))) for a, b, w_ in caps]
+    cap_cy = int(fh * 0.5)
 
     # 6) render frames
     rng = np.random.default_rng(7)
@@ -723,7 +706,7 @@ def build(story_path, out_root, preview, offline, allow_any_length):
     enc = subprocess.Popen(
         ["ffmpeg", "-v", "error", "-y", "-f", "rawvideo", "-pix_fmt", "rgb24", "-s", f"{fw}x{fh}", "-r", str(FPS),
          "-i", "-", "-i", str(wav), "-c:v", "libx264", "-preset", "veryfast" if preview else "medium",
-         "-crf", "24", "-maxrate", "2M", "-bufsize", "4M", "-pix_fmt", "yuv420p", "-c:a", "aac", "-b:a", "192k", "-shortest",
+         "-crf", "19", "-maxrate", "8M", "-bufsize", "16M", "-pix_fmt", "yuv420p", "-c:a", "aac", "-b:a", "192k", "-shortest",
          "-movflags", "+faststart", str(mp4)], stdin=subprocess.PIPE)
     nframes = int(total * FPS)
     flick = np.convolve(rng.normal(0, 1, nframes + 20), np.ones(4) / 4, mode="same")
@@ -765,10 +748,14 @@ def build(story_path, out_root, preview, offline, allow_any_length):
             if a <= tt < b:
                 k = min(1.0, (tt - a) / 0.12)
                 composite(frame, arr, x, y + int((1 - k) * 18 * s), k)
-        for a, b, variants in cap_frames:
+        for a, b, arr in cap_frames:
             if a <= tt < b:
-                arr = next((v for wa, wb, v in variants if wa <= tt < wb), variants[-1][2])
-                composite(frame, arr, (fw - arr.shape[1]) // 2, cap_y)
+                k = min(1.0, (tt - a) / 0.14)
+                sc_ = 0.8 + 0.2 * (1 - (1 - k) ** 3) + 0.06 * (1 - k)  # pop-in
+                arr2 = arr
+                if k < 1:
+                    arr2 = np.asarray(Image.fromarray(arr).resize((max(2, int(arr.shape[1] * sc_)), max(2, int(arr.shape[0] * sc_))), Image.BILINEAR))
+                composite(frame, arr2, (fw - arr2.shape[1]) // 2, cap_cy - arr2.shape[0] // 2, min(1.0, k * 1.5))
                 break
         out8 = np.clip(frame, 0, 255).astype(np.uint8)
         enc.stdin.write(out8.tobytes())
@@ -783,7 +770,7 @@ def build(story_path, out_root, preview, offline, allow_any_length):
     # 7) side files
     def ts(x):
         return f"{int(x // 3600):02}:{int(x % 3600 // 60):02}:{int(x % 60):02},{int(x * 1000 % 1000):03}"
-    srt = [f"{i + 1}\n{ts(a)} --> {ts(b)}\n{' '.join(w_ for _, _, w_, _ in caps[i])}\n"
+    srt = [f"{i + 1}\n{ts(a)} --> {ts(b)}\n{caps[i][2]}\n"
            for i, (a, b, _) in enumerate(cap_frames)]
     (out / "captions.srt").write_text("\n".join(srt))
     meta = dict(id=sid, title=story["title"], duration=round(total, 2), video=mp4.name,
