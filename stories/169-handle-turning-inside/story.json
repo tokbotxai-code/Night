@@ -156,6 +156,18 @@
    ]
   },
   {
+   "narration": "I held my breath, and the room held its breath with me.",
+   "pre": 0.1,
+   "post": 0.5,
+   "shots": [
+    {
+     "image_file": "78.jpg",
+     "motion": "slow_zoom_in"
+    }
+   ],
+   "sfx": []
+  },
+  {
    "narration": "So tell me. Would you let it out, or hold the door shut?",
    "pre": 0.1,
    "post": 0.6,

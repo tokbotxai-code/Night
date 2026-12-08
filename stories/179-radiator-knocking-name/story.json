@@ -156,6 +156,18 @@
    ]
   },
   {
+   "narration": "The whole flat was listening, and so was whatever lived beneath it.",
+   "pre": 0.1,
+   "post": 0.5,
+   "shots": [
+    {
+     "image_file": "52.jpg",
+     "motion": "slow_zoom_in"
+    }
+   ],
+   "sfx": []
+  },
+  {
    "narration": "So tell me. Would you lift the board, or leave the flat?",
    "pre": 0.1,
    "post": 0.6,
