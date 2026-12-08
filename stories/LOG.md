@@ -261,3 +261,4 @@ Każda seria: jeden narrator, jedno miejsce, motyw przewodni, odcinek urywa spra
 | 178 | 178-corridor-light-timer | event (home); kadry z banku; Kokoro am_michael; długi | 71.2 s | 22.12.2026 00:00 UK (19:00 ET dzień wcześniej) | zaplanowany w Metricool (TikTok+YT :00, IG :01), ocena 8 |
 | 179 | 179-radiator-knocking-name | object (home); kadry z banku; Kokoro am_michael; długi | 65.6 s | 22.12.2026 03:00 UK (22:00 ET dzień wcześniej) | zaplanowany w Metricool (TikTok+YT :00, IG :01), ocena 8 |
 | 180 | 180-party-extra-guest | event (public place); kadry z banku; Kokoro bm_george; długi | 72.5 s | 22.12.2026 20:00 UK (20:00 UK) | zaplanowany w Metricool (TikTok+YT :00, IG :01), ocena 8 |
+| 181 | 181-thirteen-steps | event (home); kadry z banku; Kokoro am_michael; nowy format 25-40 s | 32.4 s | 23.12.2026 00:00 UK (19:00 ET 22.12) | zaplanowany w Metricool (TikTok+YT :00, IG :01), ocena 8 |
