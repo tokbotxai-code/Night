@@ -1,0 +1,30 @@
+name: media-to-vps
+# Kopiuje nowe filmy z gałęzi media na serwer (panel.novopix.uk/media/night/<id>/final.mp4).
+# Bez sekretów: serwer sprawdza token OIDC GitHuba (repo Night, gałąź media).
+on:
+  push:
+    branches: [media]
+  workflow_dispatch:
+    inputs:
+      ids: { description: "id filmów oddzielone spacją (puste = wszystkie)", required: false }
+permissions:
+  contents: read
+  id-token: write
+jobs:
+  send:
+    runs-on: ubuntu-latest
+    timeout-minutes: 30
+    steps:
+      - uses: actions/checkout@v4
+        with: { fetch-depth: 2 }
+      - name: Wysyłka
+        env: { IDS: "${{ github.event.inputs.ids }}" }
+        run: |
+          if [ "$GITHUB_EVENT_NAME" = workflow_dispatch ]; then
+            if [ -n "$IDS" ]; then L=$(for i in $IDS; do echo "$i/final.mp4"; done); else L=$(ls */final.mp4); fi
+          else L=$(git diff --name-only HEAD~1 HEAD -- '*/final.mp4' 2>/dev/null || ls */final.mp4); fi
+          for f in $L; do
+            [ -f "$f" ] || continue
+            T=$(curl -sf -H "Authorization: bearer $ACTIONS_ID_TOKEN_REQUEST_TOKEN" "$ACTIONS_ID_TOKEN_REQUEST_URL&audience=novopix-deploy" | jq -r .value)
+            curl -sf --retry 3 -X POST -H "Authorization: Bearer $T" -H "Content-Type: application/octet-stream" --data-binary @"$f" "https://panel.novopix.uk/api/deploy/night-media?name=$f" && echo "ok $f"
+          done
