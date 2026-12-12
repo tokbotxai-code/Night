@@ -15,7 +15,7 @@ from pathlib import Path
 ROOT = Path(__file__).resolve().parent.parent
 REMOTE = "https://github.com/tokbotxai-code/Night.git"
 BRANCH = "media"
-RAW = "https://raw.githubusercontent.com/tokbotxai-code/Night/media"
+RAW = "https://panel.novopix.uk/media/night"  # copied from the media branch by .github/workflows/media.yml
 
 
 def git(*a, cwd):
@@ -53,7 +53,7 @@ def main():
         else:
             raise SystemExit("push to media branch failed")
     url = f"{RAW}/{sid}/final.mp4"
-    for _ in range(30):  # raw.githubusercontent.com can lag a moment after a push
+    for _ in range(60):  # the media-branch workflow copies the file to the server in ~1-3 min
         try:
             with urllib.request.urlopen(urllib.request.Request(url, method="HEAD"), timeout=30) as resp:
                 if resp.status == 200:
